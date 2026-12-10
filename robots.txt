@@ -1,0 +1,43 @@
+# 나주상회 공식 홈페이지 (광주 양동시장 홍어 전문점)
+# AI 검색·답변 엔진과 일반 검색엔진의 수집을 모두 허용합니다.
+
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: OAI-AdsBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Anthropic-ai
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://gochuzang21-collab.github.io/sitemap.xml
